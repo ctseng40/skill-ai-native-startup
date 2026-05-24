@@ -1,5 +1,9 @@
 # AI-Native Startup Coach — a Claude Code Skill
 
+![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-d97757)
+![Stages: Idea · MVP · Launch · Scale](https://img.shields.io/badge/Stages-Idea%20%C2%B7%20MVP%20%C2%B7%20Launch%20%C2%B7%20Scale-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
 A [Claude Code](https://claude.com/claude-code) **skill** that coaches a founder
 through building a lean, AI-native startup — stage by stage. It maps whatever
 you're working on to the four stages of the startup lifecycle, holds you to each
